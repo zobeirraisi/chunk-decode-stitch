@@ -1,0 +1,1267 @@
+{
+ "protocol": "200 LTB images drawn uniformly at random (seed 2026); label compared visually with the image by the first author, who saw only the image and the label; 36-char protocol; first_pass = this blind verdict; judgment = final verdict (for the images that are also in consensus_judgments.json, the verdict given there, with the readers' string shown)",
+ "records": [
+  {
+   "rank": 0,
+   "id": "img/openvino_1039046.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 1,
+   "id": "img/openvino_1615817.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 2,
+   "id": "img/openvino_236242.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 3,
+   "id": "img/lsvt_19376.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 4,
+   "id": "img/0552_10.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 5,
+   "id": "img/lsvt_30877.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "niujiexiliyiqucommunityservicecenter"
+  },
+  {
+   "rank": 6,
+   "id": "img/openvino_1223775.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 7,
+   "id": "img/openvino_451486.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 8,
+   "id": "img/0115_2.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 9,
+   "id": "img/openvino_623402.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 10,
+   "id": "img/neocr_242.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 11,
+   "id": "img/lsvt_29794.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 12,
+   "id": "img/textocr_411578.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 13,
+   "id": "img/mtwi_34825.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 14,
+   "id": "img/hierscene_511062.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 15,
+   "id": "img/openvino_731444.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 16,
+   "id": "img/0424_5.jpg",
+   "first_pass": "correct",
+   "judgment": "correct",
+   "author_note": "There are alos text in the image including Prime FIRST that are visible but some are partially occluded."
+  },
+  {
+   "rank": 17,
+   "id": "img/lsvt_27911.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 18,
+   "id": "img/lsvt_36364.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 19,
+   "id": "img/rctw_5402.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "stategridelectricpowerresearchinstitute"
+  },
+  {
+   "rank": 20,
+   "id": "img/uber_120587.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 21,
+   "id": "img/uber_115763.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 22,
+   "id": "img/mtwi_19953.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "isthereanyonewhohasntsufferedforthesecretlovewealwaysthinkthatloveisveryheavyheavy"
+  },
+  {
+   "rank": 23,
+   "id": "img/openvino_1168517.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 24,
+   "id": "img/lsvt_37054.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 25,
+   "id": "img/lsvt_15786.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 26,
+   "id": "img/openvino_1977382.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 27,
+   "id": "img/0488_0.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 28,
+   "id": "img/lsvt_16034.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 29,
+   "id": "img/openvino_570469.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 30,
+   "id": "img/openvino_1569611.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "wwwflickrcomphotosfotosbyflick"
+  },
+  {
+   "rank": 31,
+   "id": "img/mtwi_26134.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 32,
+   "id": "img/mtwi_41033.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 33,
+   "id": "img/hierscene_782445.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 34,
+   "id": "img/uber_101764.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 35,
+   "id": "img/uber_15919.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 36,
+   "id": "img/0576_11.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "2009davidcameronvowedtocap"
+  },
+  {
+   "rank": 37,
+   "id": "img/0592_4.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "butlerofficesupplyprinting"
+  },
+  {
+   "rank": 38,
+   "id": "img/uber_18883.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 39,
+   "id": "img/lsvt_35826.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "nspaintingarteducationcenter",
+   "author_note": "just the last letter is cutted that is 'r'"
+  },
+  {
+   "rank": 40,
+   "id": "img/hierscene_935585.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "bradfordrodleykirkstallleeds"
+  },
+  {
+   "rank": 41,
+   "id": "img/mtwi_37282.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "beautypomegranatefreshwatersurplus"
+  },
+  {
+   "rank": 42,
+   "id": "img/lsvt_1268.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 43,
+   "id": "img/rctw_2810.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 44,
+   "id": "img/uber_106398.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 45,
+   "id": "img/lsvt_37986.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 46,
+   "id": "img/neocr_2574.jpg",
+   "first_pass": "ambiguous",
+   "judgment": "ambiguous"
+  },
+  {
+   "rank": 47,
+   "id": "img/mtwi_22598.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "thisdriveismanufacturedbyseagateforoem"
+  },
+  {
+   "rank": 48,
+   "id": "img/lsvt_34804.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "tibetlalegendeculturaldevelopmentcenter"
+  },
+  {
+   "rank": 49,
+   "id": "img/hierscene_56662.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 50,
+   "id": "img/uber_96763.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 51,
+   "id": "img/lsvt_35501.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 52,
+   "id": "img/0552_20.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 53,
+   "id": "img/0026_6.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 54,
+   "id": "img/hierscene_12767.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 55,
+   "id": "img/hierscene_609383.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 56,
+   "id": "img/hierscene_842498.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 57,
+   "id": "img/openvino_380440.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "wwwyoutubecomrealnollymovies"
+  },
+  {
+   "rank": 58,
+   "id": "img/lsvt_37824.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 59,
+   "id": "img/mtwi_32729.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 60,
+   "id": "img/hierscene_614217.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 61,
+   "id": "img/lsvt_27134.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 62,
+   "id": "img/openvino_532270.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 63,
+   "id": "img/mtwi_29089.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 64,
+   "id": "img/neocr_758.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 65,
+   "id": "img/uber_105536.jpg",
+   "first_pass": "correct",
+   "judgment": "correct",
+   "author_note": "blurry text"
+  },
+  {
+   "rank": 66,
+   "id": "img/hierscene_639153.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 67,
+   "id": "img/lsvt_22638.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "ervisorytrainingandtestingcenter"
+  },
+  {
+   "rank": 68,
+   "id": "img/rctw_3277.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 69,
+   "id": "img/mtwi_17930.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "professionalfacialfromfrance"
+  },
+  {
+   "rank": 70,
+   "id": "img/hierscene_828409.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 71,
+   "id": "img/uber_84103.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 72,
+   "id": "img/mtwi_8786.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 73,
+   "id": "img/lsvt_29275.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "machineelectricityrdcoltd"
+  },
+  {
+   "rank": 74,
+   "id": "img/openvino_133189.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 75,
+   "id": "img/openvino_1830021.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 76,
+   "id": "img/hierscene_234189.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 77,
+   "id": "img/mtwi_15685.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "sodiumcromoglicateeyedrops"
+  },
+  {
+   "rank": 78,
+   "id": "img/lsvt_10663.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 79,
+   "id": "img/openvino_1872703.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 80,
+   "id": "img/lsvt_15566.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 81,
+   "id": "img/uber_124476.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 82,
+   "id": "img/mtwi_20357.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 83,
+   "id": "img/openvino_1780580.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 84,
+   "id": "img/lsvt_1061.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 85,
+   "id": "img/rctw_4245.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 86,
+   "id": "img/mtwi_37897.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "forahealthyandvitallookwith"
+  },
+  {
+   "rank": 87,
+   "id": "img/lsvt_36962.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 88,
+   "id": "img/rctw_1245.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 89,
+   "id": "img/rctw_1181.jpg",
+   "first_pass": "ambiguous",
+   "judgment": "ambiguous"
+  },
+  {
+   "rank": 90,
+   "id": "img/textocr_339078.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 91,
+   "id": "img/openvino_123222.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 92,
+   "id": "img/0477_10.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 93,
+   "id": "img/uber_201432.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 94,
+   "id": "img/openvino_1726689.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 95,
+   "id": "img/openvino_335310.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 96,
+   "id": "img/uber_39583.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 97,
+   "id": "img/lsvt_22682.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 98,
+   "id": "img/mtwi_45213.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 99,
+   "id": "img/rctw_1877.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 100,
+   "id": "img/openvino_810031.jpg",
+   "first_pass": "correct",
+   "judgment": "correct",
+   "author_note": "there are also other text in the imge"
+  },
+  {
+   "rank": 101,
+   "id": "img/lsvt_26277.jpg",
+   "first_pass": "correct",
+   "judgment": "correct",
+   "author_note": "there are also a line abve written \"cetre for urban forest\""
+  },
+  {
+   "rank": 102,
+   "id": "img/0422_13.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 103,
+   "id": "img/lsvt_33507.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 104,
+   "id": "img/lsvt_24230.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 105,
+   "id": "img/mtwi_13038.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "helpsrelieveswellingheavinesspainand"
+  },
+  {
+   "rank": 106,
+   "id": "img/mtwi_18915.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "humandesignsolidandreliablequalityassuranceofhighqualityselection"
+  },
+  {
+   "rank": 107,
+   "id": "img/lsvt_29063.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 108,
+   "id": "img/openvino_1211060.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "wwwfacebookcomdanialfarihibahrom"
+  },
+  {
+   "rank": 109,
+   "id": "img/lsvt_9432.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 110,
+   "id": "img/mtwi_15142.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 111,
+   "id": "img/rctw_5022.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 112,
+   "id": "img/0467_8.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 113,
+   "id": "img/hierscene_248984.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "httpsdocsgooglecompresentationd1mt9v0wjbaksupze2tlbmerrvfahacpmlr5borjccokcpresentslideidg1"
+  },
+  {
+   "rank": 114,
+   "id": "img/lsvt_5491.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 115,
+   "id": "img/lsvt_15738.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 116,
+   "id": "img/mtwi_678.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "carvedanntattoopigmentseries"
+  },
+  {
+   "rank": 117,
+   "id": "img/mtwi_20593.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 118,
+   "id": "img/mlt19_40877.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 119,
+   "id": "img/openvino_642083.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 120,
+   "id": "img/lsvt_29641.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "shanghaiqingpuxinxingxiangsuzhipinchang"
+  },
+  {
+   "rank": 121,
+   "id": "img/lsvt_33578.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "shanghaipudongnewareamedicinalmaterialcoltd"
+  },
+  {
+   "rank": 122,
+   "id": "img/rctw_2099.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 123,
+   "id": "img/openvino_707460.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "wwwcrystalmountainresortcom"
+  },
+  {
+   "rank": 124,
+   "id": "img/openvino_567226.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "httpwwwflickrcomphotosadrianadeargentina"
+  },
+  {
+   "rank": 125,
+   "id": "img/hierscene_238296.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 126,
+   "id": "img/hierscene_213698.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 127,
+   "id": "img/openvino_81219.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 128,
+   "id": "img/openvino_2004657.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 129,
+   "id": "img/mtwi_50980.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "waixingeducationtechnology"
+  },
+  {
+   "rank": 130,
+   "id": "img/openvino_230235.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "codenamemikalivejournalcom"
+  },
+  {
+   "rank": 131,
+   "id": "img/uber_175378.jpg",
+   "first_pass": "ambiguous",
+   "judgment": "ambiguous"
+  },
+  {
+   "rank": 132,
+   "id": "img/lsvt_18596.jpg",
+   "first_pass": "ambiguous",
+   "judgment": "ambiguous",
+   "author_note": "Only the first word is hard to see"
+  },
+  {
+   "rank": 133,
+   "id": "img/openvino_1983338.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 134,
+   "id": "img/lsvt_28288.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 135,
+   "id": "img/uber_164767.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 136,
+   "id": "img/hierscene_26238.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 137,
+   "id": "img/lsvt_38417.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 138,
+   "id": "img/0717_7.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 139,
+   "id": "img/lsvt_37318.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 140,
+   "id": "img/lsvt_23819.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 141,
+   "id": "img/textocr_393369.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 142,
+   "id": "img/uber_92431.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 143,
+   "id": "img/openvino_1120961.jpg",
+   "first_pass": "ambiguous",
+   "judgment": "ambiguous"
+  },
+  {
+   "rank": 144,
+   "id": "img/rctw_5621.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "thetraditionalformulaofmoderntechnology"
+  },
+  {
+   "rank": 145,
+   "id": "img/rctw_7362.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "leasewaitbehindthe1metreline"
+  },
+  {
+   "rank": 146,
+   "id": "img/mtwi_36070.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 147,
+   "id": "img/rctw_2919.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 148,
+   "id": "img/openvino_1049834.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "regularbuckwheatbuttermilkor"
+  },
+  {
+   "rank": 149,
+   "id": "img/lsvt_31720.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 150,
+   "id": "img/lsvt_37008.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 151,
+   "id": "img/openvino_307801.jpg",
+   "first_pass": "correct",
+   "judgment": "correct",
+   "author_note": "the last word that I wrote was in the below line that was not in the label"
+  },
+  {
+   "rank": 152,
+   "id": "img/uber_135407.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 153,
+   "id": "img/openvino_696394.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 154,
+   "id": "img/lsvt_36946.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 155,
+   "id": "img/uber_207825.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 156,
+   "id": "img/openvino_33679.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 157,
+   "id": "img/uber_70817.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 158,
+   "id": "img/mtwi_18517.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "allmatchfashionisthevantofollow"
+  },
+  {
+   "rank": 159,
+   "id": "img/lsvt_34594.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "datuanreceptionwindowofpudongnewdistricthighwayadministrationbureau"
+  },
+  {
+   "rank": 160,
+   "id": "img/uber_142645.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 161,
+   "id": "img/lsvt_14105.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 162,
+   "id": "img/uber_195540.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 163,
+   "id": "img/0628_1.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 164,
+   "id": "img/lsvt_13927.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 165,
+   "id": "img/mtwi_4498.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "ganooermarepairskinimargoldrelieveskinialoemourishskinibamboopureifyskin"
+  },
+  {
+   "rank": 166,
+   "id": "img/mtwi_51083.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 167,
+   "id": "img/0455_4.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 168,
+   "id": "img/mtwi_19954.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "andcouldbetheheaviestthingintheworld"
+  },
+  {
+   "rank": 169,
+   "id": "img/mtwi_7599.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "httpshopmtaobaocomshopshopindexhtmspmaiz3i7actiondstoreshopid11852904"
+  },
+  {
+   "rank": 170,
+   "id": "img/openvino_695140.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 171,
+   "id": "img/hierscene_614984.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 172,
+   "id": "img/openvino_154512.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 173,
+   "id": "img/lsvt_527.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 174,
+   "id": "img/lsvt_26189.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "liaosheninternationalbuilding"
+  },
+  {
+   "rank": 175,
+   "id": "img/mtwi_1361.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 176,
+   "id": "img/0114_3.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "prescriptiondrugsgenericsotcdrugssnackssoftdrinkssouvenirsprescriptiondrugsgenericsotcdrugssnackssoftdrink"
+  },
+  {
+   "rank": 177,
+   "id": "img/uber_183832.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 178,
+   "id": "img/uber_192355.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 179,
+   "id": "img/rctw_4728.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 180,
+   "id": "img/textocr_499775.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 181,
+   "id": "img/neocr_3061.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 182,
+   "id": "img/hierscene_193424.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 183,
+   "id": "img/lsvt_13924.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 184,
+   "id": "img/openvino_1510060.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 185,
+   "id": "img/mtwi_42551.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "tsrwatermarkimageunregisteredversionthislineisremovedwhenregistered"
+  },
+  {
+   "rank": 186,
+   "id": "img/mtwi_3631.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "360millionfamilesofcommonchoice",
+   "author_note": "I can not say the word after assume a \" \" at above is so hard to see"
+  },
+  {
+   "rank": 187,
+   "id": "img/uber_43212.jpg",
+   "first_pass": "ambiguous",
+   "judgment": "ambiguous",
+   "author_note": "The text is correct but i can not see the first and last words"
+  },
+  {
+   "rank": 188,
+   "id": "img/lsvt_8560.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 189,
+   "id": "img/uber_91562.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 190,
+   "id": "img/openvino_1284020.jpg",
+   "first_pass": "correct",
+   "judgment": "label_error",
+   "note": "final verdict from the agreement audit (Part B)",
+   "corrected": "httpwwwflickrcomphotos39302751n06"
+  },
+  {
+   "rank": 191,
+   "id": "img/lsvt_13539.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 192,
+   "id": "img/uber_199514.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 193,
+   "id": "img/openvino_41224.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 194,
+   "id": "img/openvino_1198590.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 195,
+   "id": "img/mlt19_51091.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 196,
+   "id": "img/0576_10.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 197,
+   "id": "img/lsvt_37004.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 198,
+   "id": "img/lsvt_16038.jpg",
+   "first_pass": "correct",
+   "judgment": "correct"
+  },
+  {
+   "rank": 199,
+   "id": "img/lsvt_6004.jpg",
+   "first_pass": "label_error",
+   "judgment": "label_error",
+   "corrected": "fishersvillagecateringcoltd"
+  }
+ ]
+}

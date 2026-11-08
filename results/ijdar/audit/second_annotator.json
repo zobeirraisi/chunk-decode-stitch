@@ -1,0 +1,1044 @@
+{
+ "protocol": "Blind second annotator (anonymous). 160 LTB images: 80 from random200.json, 80 from consensus_judgments.json (stratified by code). Shown: image and original label only. Verdicts: correct, wrong, invalid (label does not describe the image), unsure. 'first' is the first author's verdict (final, as in random200.json / consensus_judgments.json) mapped to the same classes. Binary agreement = label wrong (wrong/invalid) vs not, unsure dropped.",
+ "summary": {
+  "all": {
+   "n_binary": 150,
+   "agree_binary": 0.8133333333333334,
+   "kappa_binary": 0.630866584637019,
+   "agree": 0.775,
+   "kappa": 0.6061269146608315
+  },
+  "random": {
+   "n_binary": 78,
+   "agree_binary": 0.8974358974358975,
+   "kappa_binary": 0.7393483709273184,
+   "agree": 0.9,
+   "kappa": 0.7634885439763489
+  },
+  "flagged": {
+   "n_binary": 72,
+   "agree_binary": 0.7222222222222222,
+   "kappa_binary": 0.4249201277955272,
+   "agree": 0.65,
+   "kappa": 0.43046020849224514
+  },
+  "second_random_wrong": "21/80"
+ },
+ "records": [
+  {
+   "id": "img/0114_3.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "prescriptiondrugsgenericsotcdrugssnackssoftdrinkssouvenirsprescriptiondrugsgenericsotcdrugssnackssoftdrink"
+  },
+  {
+   "id": "img/0179_18.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/0334_25.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/0422_13.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/0424_5.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/0455_4.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/0472_10.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "geborentesravenhage30november1898"
+  },
+  {
+   "id": "img/0488_0.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/0576_10.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/0628_1.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/0709_3.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/0730_0.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/Art_Scene_5129.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "wwwelllcottvileebrewingcom"
+  },
+  {
+   "id": "img/hierscene_12792.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_238296.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "wrong",
+   "second_corrected": "httplondonpicturecapitalweeblycom"
+  },
+  {
+   "id": "img/hierscene_257006.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_36423.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "wwwtasteofphillycheesesteakco"
+  },
+  {
+   "id": "img/hierscene_56662.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_583245.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_609383.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_614982.jpg",
+   "group": "flagged",
+   "first": "unsure",
+   "second": "wrong",
+   "second_corrected": "gagcaattccagatatagagcaattccagatatagagc"
+  },
+  {
+   "id": "img/hierscene_614984.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_639153.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "wrong",
+   "second_corrected": "httpappsfacebookcomgiftcreatorstep1fbfromhash0dcbe587b58ff10744dd32db15a02tfbq1authtoken1b3f3a8ae65c9172d43ba218fdfea095installed1"
+  },
+  {
+   "id": "img/hierscene_782445.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_793555.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_800464.jpg",
+   "group": "flagged",
+   "first": "unsure",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_800486.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_800496.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_800504.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_828409.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_842498.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_862094.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/hierscene_935585.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "bradfordrodleykirkstallleeds"
+  },
+  {
+   "id": "img/kaist_893.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "invalid"
+  },
+  {
+   "id": "img/lsvt_13539.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_13924.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_15566.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_15734.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "unsure"
+  },
+  {
+   "id": "img/lsvt_15786.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_16418.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_17391.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "beijingdistrictheatinggroup"
+  },
+  {
+   "id": "img/lsvt_18646.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "bfcshanghaimetalcarriercoltd"
+  },
+  {
+   "id": "img/lsvt_19079.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_19376.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_22124.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "chongguzhenyouxiandianshibanlichu"
+  },
+  {
+   "id": "img/lsvt_22682.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_23168.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "chomicalprocesssafetycenterofsouth"
+  },
+  {
+   "id": "img/lsvt_23387.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "unsure"
+  },
+  {
+   "id": "img/lsvt_23648.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_24451.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_25503.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_26277.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "wrong",
+   "second_corrected": "centreforurbanforestsouthchinaagriculturaluniversity"
+  },
+  {
+   "id": "img/lsvt_26764.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "beicaitowntianchineighborhoodcommittee"
+  },
+  {
+   "id": "img/lsvt_27911.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_27948.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "shanghaimacrowingsoftwaretechnologyinc"
+  },
+  {
+   "id": "img/lsvt_28288.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_29063.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_29275.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_30378.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "shanghaifortuneworlddeveiopmentcoltd"
+  },
+  {
+   "id": "img/lsvt_32642.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "beijngdistrictheatinggroupcoltd"
+  },
+  {
+   "id": "img/lsvt_33507.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_33578.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "shanghaipudongnewareamedicinalmaterialcoltd"
+  },
+  {
+   "id": "img/lsvt_34594.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_34966.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_35341.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_36003.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "publiclegalservicestationofhuacaotownminhahgdistrictshanghai"
+  },
+  {
+   "id": "img/lsvt_36245.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "ccccinstituteofurbanregionaldevelopmentplanning"
+  },
+  {
+   "id": "img/lsvt_36364.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_36490.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "schmersalindustrialswitchgearshanghaicoltd"
+  },
+  {
+   "id": "img/lsvt_36962.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_37004.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_37824.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_37986.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/lsvt_9949.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "natlonaleconomyresearchinstituteofguangdongunive"
+  },
+  {
+   "id": "img/mlt19_40877.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/mlt19_51091.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_1131.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "httpshop64806008taobaocom"
+  },
+  {
+   "id": "img/mtwi_1361.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_15178.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_15685.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "sodiumcromoglicateeyedrops"
+  },
+  {
+   "id": "img/mtwi_16981.jpg",
+   "group": "flagged",
+   "first": "unsure",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_17536.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "evenbebetterthanputtingaringonitsincechhabitatingparticipants"
+  },
+  {
+   "id": "img/mtwi_17930.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "professionalfacialfromfrance"
+  },
+  {
+   "id": "img/mtwi_18516.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "thetrendbeautifullaceeleqantromantic"
+  },
+  {
+   "id": "img/mtwi_18915.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "humandesignsolidandreliablequalityassuranceofhighqualityselection"
+  },
+  {
+   "id": "img/mtwi_19715.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "over100yearscaringforbabies"
+  },
+  {
+   "id": "img/mtwi_19953.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "isthereanyonewhohasntsufferedforthesecretlovewealwaysthinkthatloveisveryheavyheavy"
+  },
+  {
+   "id": "img/mtwi_20357.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_20529.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_21446.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_22597.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "notsuitableforlaptopcomputeruse"
+  },
+  {
+   "id": "img/mtwi_23409.jpg",
+   "group": "flagged",
+   "first": "unsure",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_26134.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "wrong",
+   "second_corrected": "coolaslamborghin3llargecapacitydustcup"
+  },
+  {
+   "id": "img/mtwi_30386.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_35150.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "httpsshop121601649taobaocom"
+  },
+  {
+   "id": "img/mtwi_3631.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "360millionfamiliesofcommonchoicedontassumeabitdontcheatcutindryerpricefirstdaretoextraordinary"
+  },
+  {
+   "id": "img/mtwi_37282.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "beautypomegranatefreshwatersurplus"
+  },
+  {
+   "id": "img/mtwi_37832.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "coolinvincibleresistancebitewaterproofinvincibleinvincibleinvincibledirtcan"
+  },
+  {
+   "id": "img/mtwi_37897.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "forahealthyandvitallookwith"
+  },
+  {
+   "id": "img/mtwi_42076.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "loveismorethanaworditsayssomuch"
+  },
+  {
+   "id": "img/mtwi_42551.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "tsrwatermarkimageunregisteredversionthislineisremovedwhenregistered"
+  },
+  {
+   "id": "img/mtwi_42889.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_45213.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_48540.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_50253.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "caraccessoriescarseatcushions"
+  },
+  {
+   "id": "img/mtwi_50980.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "waixingeducationtechnology"
+  },
+  {
+   "id": "img/mtwi_678.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/mtwi_7599.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "httpshopmtaobaocomshopshopindexhtmspmaiz3i7cactiondstoreshopid11852904"
+  },
+  {
+   "id": "img/mtwi_8335.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/neocr_2574.jpg",
+   "group": "random",
+   "first": "unsure",
+   "second": "unsure"
+  },
+  {
+   "id": "img/openvino_103637.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "httpwwwflickrcomphotos39302751no6"
+  },
+  {
+   "id": "img/openvino_1039046.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_1168517.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_1211060.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_1481278.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "kauppaopistostaammattikorkeakouluksi"
+  },
+  {
+   "id": "img/openvino_152362.jpg",
+   "group": "flagged",
+   "first": "unsure",
+   "second": "unsure"
+  },
+  {
+   "id": "img/openvino_1563131.jpg",
+   "group": "flagged",
+   "first": "invalid",
+   "second": "invalid"
+  },
+  {
+   "id": "img/openvino_1568247.jpg",
+   "group": "flagged",
+   "first": "invalid",
+   "second": "invalid"
+  },
+  {
+   "id": "img/openvino_1569611.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "wwwflickrcomphocosfocoshyflick"
+  },
+  {
+   "id": "img/openvino_1615817.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_1659705.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_1726386.jpg",
+   "group": "flagged",
+   "first": "invalid",
+   "second": "invalid"
+  },
+  {
+   "id": "img/openvino_1780580.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_1795609.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "00000000000000000000000000000000000000000000"
+  },
+  {
+   "id": "img/openvino_1848225.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "httoflickrcomphotosdalbera"
+  },
+  {
+   "id": "img/openvino_2004657.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_259859.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "livrescdjeuxconsolesdisquesdvd"
+  },
+  {
+   "id": "img/openvino_335310.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_33652.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "httpstwittercomhundredzeros"
+  },
+  {
+   "id": "img/openvino_33679.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_343738.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_380440.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "wwwyoutubecomrealnollymovies"
+  },
+  {
+   "id": "img/openvino_451486.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_52892.jpg",
+   "group": "flagged",
+   "first": "invalid",
+   "second": "unsure"
+  },
+  {
+   "id": "img/openvino_570469.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_623402.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_642083.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_695140.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_731444.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/openvino_874076.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "prxcipucintereltintervtrunq"
+  },
+  {
+   "id": "img/rctw_1181.jpg",
+   "group": "random",
+   "first": "unsure",
+   "second": "unsure"
+  },
+  {
+   "id": "img/rctw_1222.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/rctw_1245.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/rctw_2810.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/rctw_5402.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "stategridelectricpowerresearchinstitute"
+  },
+  {
+   "id": "img/rctw_6686.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "statutoryholidaysbusinesshourstodotannouncement"
+  },
+  {
+   "id": "img/rctw_7362.jpg",
+   "group": "random",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "leasewaitbehindthe1metreline"
+  },
+  {
+   "id": "img/uber_105536.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_120587.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_121272.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_135407.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_142645.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_146547.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_15519.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_183832.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_197475.jpg",
+   "group": "flagged",
+   "first": "invalid",
+   "second": "invalid"
+  },
+  {
+   "id": "img/uber_39014.jpg",
+   "group": "flagged",
+   "first": "wrong",
+   "second": "wrong",
+   "second_corrected": "thepeaksassistedlivingcenter"
+  },
+  {
+   "id": "img/uber_41214.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_59062.jpg",
+   "group": "flagged",
+   "first": "correct",
+   "second": "correct"
+  },
+  {
+   "id": "img/uber_70817.jpg",
+   "group": "random",
+   "first": "correct",
+   "second": "correct"
+  }
+ ]
+}

@@ -1,7 +1,10 @@
 # Out-of-Length Scene Text Recognition
 
 Code for **"Out-of-Length Scene Text Recognition: A Two-Axis Diagnosis and a
-Training-Free Fix"** (under review).
+Training-Free Fix"** (arXiv:2607.23194), and for its follow-up
+**"Reading Long Scene Text with Word-Level Recognizers: Multi-Grid Consensus
+and an Audit of the Long Text Benchmark"** (under review; see
+[Multi-grid consensus and the LTB audit](#multi-grid-consensus-and-the-ltb-audit)).
 
 Two parts, matching the paper:
 
@@ -95,6 +98,41 @@ python train_2drope_str.py \
 python nc_rotate.py --model ours:<ckpt.pt> --tag base --src ltb --amp   # rotated reads
 python nc_rotate_eval.py --tag base --src ltb                            # scoring
 ```
+
+## Multi-grid consensus and the LTB audit
+
+Multi-grid consensus (MGC) reads a line with K phase-shifted stride-64 crop
+grids, stitches each grid with the unchanged chunk-decode-stitch stitcher, and
+takes a character-level ROVER-style vote (K=3 by default). All LTB numbers of
+the follow-up manuscript are computed on CPU from stored per-crop reads.
+
+| Step | Script(s) |
+|---|---|
+| Whole pipeline (GPU reads, then every table and figure; resumable) | `run_ijdar_consensus.sh` |
+| Crop reads of our checkpoints and torch.hub models (stride 8) | `nc_dump.py` |
+| Rotated reads (portrait rule), SVTRv2-B, SMTR views, line models | `ijdar_mv_reads.py` |
+| Consensus, paired tests, layout subsets, length curve, corrected labels, ablations | `ijdar_consensus.py` |
+| Width gate and short-text check | `ijdar_s64_view.py`, `nc_gate_sweep.py`, `ijdar_short_text.py` |
+| Native text-line recognizers (OpenOCR line model, UniRec-0.1B) | `ijdar_line_baselines.py`, `ijdar_line_eval.py` |
+| SMTR / SVTRv2-B (OpenOCR checkpoints, deterministic FP32) | `nc_smtr_dump.py`, `nc_openocr_cds.py` |
+| Label-agreement flags, leave-one-voter-out | `ijdar_analysis.py`, `ijdar_extra.py` |
+| Second-annotator page and agreement (Cohen's kappa) | `ijdar_blind_annotation.py` |
+| Cost | `ijdar_cost.py` |
+| Figures | `make_ijdar_*_figure.py` |
+
+The OpenOCR models (SMTR, SVTRv2-B, the line models) run in a separate
+environment with [OpenOCR](https://github.com/Topdu/OpenOCR) installed; the
+scripts expect the repository in `../external/OpenOCR` and the checkpoints
+under `../external/` (paths are arguments). SMTR is nondeterministic under the
+default TF32 setting, so all OpenOCR reads use deterministic FP32.
+
+**LTB audit data** (`results/ijdar/audit/`, see its README): corrected labels
+for all 4,789 LTB images (558 corrected, 16 invalid), the per-image verdicts
+for the 650 agreement-flagged images and for a blind random sample of 200, the
+second annotator's verdicts, and the layout subsets (multi-crop, portrait,
+narrow landscape). Image ids only; the images must be obtained from the LTB
+release. We recommend reporting results on both the original and the
+corrected labels and per layout subset.
 
 ## Citation
 
